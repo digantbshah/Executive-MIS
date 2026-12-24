@@ -1,0 +1,6 @@
+{
+  "name": "Ledgerline MIS",
+  "description": "Weekly executive Revenue & Cost MIS reporting suite featuring P&L variance bridges, unit economics, cost ledgers, channel mix analytics, and exportable board packs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
